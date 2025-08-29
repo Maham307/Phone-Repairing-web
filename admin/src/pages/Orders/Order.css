@@ -1,0 +1,64 @@
+.orderItem {
+  display: grid;
+  grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr;
+  align-items: start;
+  gap: 30px;
+  border: 1px solid #1374AB;
+  padding: 20px;
+  margin: 30px 0px;
+  font-size: 14px;
+  color: #505050;
+}
+
+.orderItem img {
+  width: 50px;
+}
+
+.orderItem-phone,
+.orderItem-name {
+  font-weight: 600;
+}
+
+.orderItem-name {
+  margin-top: 30px;
+  margin-bottom: 5px;
+}
+
+.orderItem-address {
+  margin-bottom: 10px;
+}
+
+.orderItem select {
+  background-color: #d6ebf8;
+  border: 1px solid #1374AB;
+  width: max(10vw, 120px);
+  padding: 10px;
+  outline: none;
+}
+
+/* 📱 Tablet Screens */
+@media (max-width: 1024px) {
+  .orderItem {
+    grid-template-columns: 0.5fr 2fr 1fr; /* Reduce to 3 columns */
+    gap: 20px;
+    font-size: 13px;
+  }
+}
+
+/* 📱 Mobile Screens */
+@media (max-width: 768px) {
+  .orderItem {
+    grid-template-columns: 1fr; /* Stack items vertically */
+    gap: 15px;
+    text-align: left;
+  }
+
+  .orderItem img {
+    width: 40px;
+    margin-bottom: 10px;
+  }
+
+  .orderItem select {
+    width: 100%; /* Full width dropdown on small screens */
+  }
+}

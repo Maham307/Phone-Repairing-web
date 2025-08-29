@@ -1,0 +1,126 @@
+.hero {
+  background: linear-gradient(180deg, #fde1ff, #e1ffea22 60%);
+  display: flex;
+  position: relative;
+  max-height: 600px;
+  overflow: hidden;
+  max-width: 1500px;
+  flex: 1;
+}
+
+.banner-img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+
+.hero-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  line-height: 1.1;
+  position: absolute;
+  top: 20%;
+  left: 5%;
+  color: white;
+  background: none;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 40%;
+}
+
+.hero-left h2 {
+  color: #1A80C3;
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.hero-left span {
+  color: #171717;
+}
+
+.hero-left p {
+  color: #171717;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Button */
+.hero-latest-btn button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  width: 120px;
+  height: 50px;
+  margin-top: 30px;
+  background-color: #1d1d1d;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.hero-latest-btn button:hover {
+  background-color: #1A80C3;
+  color: white;
+}
+
+/* 📱 Responsive */
+@media (max-width: 1024px) {
+  .hero-left {
+    max-width: 50%;
+  }
+  .hero-left h2 {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-left {
+    position: static;
+    max-width: 90%;
+    padding: 15px;
+  }
+
+  .hero-left h2 {
+    font-size: 28px;
+  }
+
+  .hero-left p {
+    font-size: 16px;
+  }
+
+  .banner-img {
+    order: -1; 
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-left h2 {
+    font-size: 24px;
+  }
+
+  .hero-left p {
+    font-size: 14px;
+  }
+
+  .hero-latest-btn button {
+    width: 100px;
+    height: 45px;
+    font-size: 12px;
+  }
+}

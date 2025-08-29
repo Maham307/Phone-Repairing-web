@@ -1,0 +1,75 @@
+.myOrders {
+    margin: 50px 0px;
+}
+
+.myOrders .container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.myOrders-order {
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 2fr 1fr;
+    align-items: center;
+    gap: 20px;
+    font-size: 14px;
+    padding: 10px 20px;
+    color: #454545;
+    border: 1px solid #1A80C3;
+    border-radius: 8px;
+}
+
+/* image */
+.myOrders-order img {
+    width: 50px;
+}
+
+.myOrders-order p span {
+    color: #1A80C3;
+}
+
+.myOrders-order p b {
+    font-weight: 500;
+    color: #454545;
+}
+
+.myOrders-order button {
+    border: none;
+    padding: 12px 0px;
+    border-radius: 4px;
+    background-color: #afd9f5;
+    cursor: pointer;
+    color: #454545;
+}
+
+/* ✅ RESPONSIVE STYLES */
+
+/* Medium screens (tablet) */
+@media (max-width: 992px) {
+    .myOrders-order {
+        grid-template-columns: 1fr 1fr 1fr;
+        font-size: 13px;
+        gap: 15px;
+    }
+}
+
+/* Small screens (mobile) */
+@media (max-width: 600px) {
+    .myOrders-order {
+        grid-template-columns: 1fr;   /* stack items */
+        text-align: left;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .myOrders-order img {
+        width: 40px;
+        margin-bottom: 8px;
+    }
+
+    .myOrders-order button {
+        width: 100%;   /* full width button */
+    }
+}

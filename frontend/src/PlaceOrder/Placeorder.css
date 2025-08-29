@@ -1,0 +1,55 @@
+.place-order {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 30px;
+    margin: 100px;
+    flex-wrap: wrap; /* allows stacking on smaller screens */
+}
+
+.place-order-left {
+    max-width: 500px;
+    width: 100%;
+}
+
+.place-order-left .title {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.place-order-left input {
+    margin-bottom: 15px;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #c5c5c5;
+    border-radius: 4px;
+    outline-color: #1A80C3;
+}
+
+.place-order-left .multi-fields {
+    display: flex;
+    gap: 10px;
+}
+
+.place-order-left .multi-fields input {
+    flex: 1; /* makes both inputs equal width */
+}
+
+.place-order-right {
+    width: 100%;
+    max-width: max(40%, 500px);
+}
+
+/* Responsive for tablets and smaller */
+@media (max-width: 768px) {
+    .place-order {
+        flex-direction: column;
+        margin: 20px;
+    }
+
+    .place-order-left,
+    .place-order-right {
+        max-width: 100%;
+    }
+}

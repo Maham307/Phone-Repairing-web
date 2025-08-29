@@ -1,0 +1,205 @@
+.logo{
+    width: 160px;
+    height: 50px;
+}
+.icon{
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.icon:hover{
+    color: #1A80C3;
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    padding: 5px;
+    box-shadow: 0 1px 3px -2px black;
+}
+.nav-logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.nav-menu{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 50px;
+    font-size: 15px;
+    font-weight: 500;
+    
+}
+.nav-menu li{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.nav-menu li:hover{
+    color: #1A80C3;
+}
+.nav-login-cart{
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+.nav-login-cart button{
+    width: 130px;
+    height: 58px;
+    outline: none;
+    border: 1px solid #7a7a7a;
+    border-radius: 75px;
+    color: black;
+    font-size: 15px;
+    font-weight: 500;
+    background-color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.nav-login-cart button:active{
+    background-color: #1A80C3;
+    border: 1px solid white;
+    color: white;
+}
+.dot{
+    width: 22px;
+    height: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -45px;
+    margin-left: -55px;
+    border-radius: 11px;
+    font-size: 14px;
+    background-color: red;
+    color: white;
+}
+.hr-custom{
+    width: 40px;
+    height: 3px;
+    background-color: #1A80C3; /* 🔴 Red line */
+    border: none;
+    margin: 4px auto 0 auto;
+    border-radius: 2px;  
+}
+.navbar-profile{
+    position: relative;
+    cursor: pointer;
+}
+.navbar-profile img{
+    width: 40px;
+}
+.navbar-profile:hover .nav-profile-dropdown{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    background-color: #f1f5f8;
+    padding: 2px 25px;
+    border-radius: 4px;
+    border: 1px solid #1A80C3;
+    outline: 2px solid white;
+    list-style: none;
+    
+}
+.nav-profile-dropdown{
+    position: absolute;
+    display: none;
+    right: 0;
+    z-index: 1;
+}
+.nav-profile-dropdown li:hover{
+    color: #1A80C3;
+}
+.nav-profile-dropdown li{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+.nav-profile-dropdown img{
+    width: 25px;
+}
+
+@media (max-width: 1050px) {
+    .logo {
+        width: 140px;
+        height: auto;
+    }
+    .nav-menu {
+        gap: 25px;
+        font-size: 14px;
+    }
+    .nav-login-cart {
+        gap: 25px;
+    }
+    .nav-login-cart button {
+        width: 110px;
+        height: 48px;
+        font-size: 14px;
+    }
+}
+
+/* Small tablet / large phone view (768px and below) */
+@media (max-width: 768px) {
+    .navbar {
+        justify-content: space-between;
+        padding: 10px 20px;
+    }
+    .nav-menu {
+        position: fixed;
+        top: 60px;
+        right: -100%;
+        flex-direction: column;
+        background-color: white;
+        width: 200px;
+        height: 100vh;
+        padding-top: 30px;
+        box-shadow: -2px 0 5px rgba(0,0,0,0.1);
+        transition: right 0.3s ease;
+        gap: 20px;
+        font-size: 15px;
+    }
+    .nav-menu.show {
+        right: 0;
+    }
+    .icon {
+        display: block;
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* Mobile view (480px and below) */
+@media (max-width: 480px) {
+    .navbar {
+        flex-direction: row;
+        padding: 8px 15px;
+    }
+    .nav-logo {
+        gap: 5px;
+    }
+    .nav-login-cart {
+        gap: 15px;
+    }
+    .nav-login-cart button {
+        width: 90px;
+        height: 40px;
+        font-size: 12px;
+    }
+    .icon {
+        width: 35px;
+        height: 35px;
+    }
+    .nav-cart-count {
+        width: 18px;
+        height: 18px;
+        font-size: 12px;
+        margin-top: -40px;
+        margin-left: -45px;
+    }
+}

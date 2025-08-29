@@ -1,0 +1,46 @@
+.Brands-list img{
+    width: 120px;
+    height: 100%;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.Brands-list img:hover{
+    border: 1px solid #1A80C3;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3); /* Bigger shadow */
+  transform: translateY(-2px);
+} 
+
+.brands{
+    display: flex ;
+    flex-direction: column ;
+    gap: 20px;
+    text-align: center;
+
+}
+.brands hr{
+    margin: 10px 10px;
+    height: 1px;
+   
+    border: none;
+    background-color: #1A80C3;
+    align-items: center;
+}
+.brands h1{
+    color: #262626;
+    font-weight: 500;
+}
+.Brands-list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 20px;
+}
+.Brands-list .active{
+    border: 1px solid #1A80C3;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3); /* Bigger shadow */
+ 
+}

@@ -1,0 +1,59 @@
+.list-table-format {
+  display: grid;
+  grid-template-columns: 0.5fr 2fr 1fr 1fr 0.5fr;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 15px;
+  border: 1px solid #cacaca;
+  font-size: 13px;
+  background: #fff;
+}
+
+.list-table-format img {
+  width: 50px;
+  border-radius: 5px;
+}
+
+/* Title row styling */
+.list-table-format.title {
+  background-color: #f9f9f9;
+  font-weight: bold;
+}
+
+/* 🔹 Tablet view */
+@media (max-width: 900px) {
+  .list-table-format {
+    grid-template-columns: 1fr 2fr 1fr;
+    font-size: 12px;
+  }
+
+  .list-table-format img {
+    width: 40px;
+  }
+}
+
+/* 🔹 Mobile view */
+@media (max-width: 600px) {
+  .list-table-format {
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: auto auto;
+    gap: 8px;
+    padding: 10px;
+    font-size: 11px;
+  }
+
+  .list-table-format img {
+    width: 35px;
+  }
+
+  /* Stack price & actions below product name */
+  .list-table-format p:nth-child(3),
+  .list-table-format p:nth-child(4),
+  .list-table-format p:nth-child(5) {
+    grid-column: span 2;
+    text-align: left;
+  }
+}
+.cursor{
+    cursor: pointer;
+}

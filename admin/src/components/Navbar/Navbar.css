@@ -1,0 +1,13 @@
+
+.profile{
+    width: 50px;
+}
+.logo{
+    width: max(10%, 80px);
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 4%;
+}
